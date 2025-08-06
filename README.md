@@ -1,4 +1,4 @@
-# Bilfen Okul API
+# Okul API
 
 Okul öğrencilerini seviyelere atayabilen ve eğitim videoları yönetebilen Node.js REST API uygulaması.
 
