@@ -1,0 +1,39 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "1. Sınıf",
+      "description": "İlkokul 1. sınıf öğrencileri",
+      "ageRange": "6-7 yaş",
+      "studentCount": 5
+    },
+    {
+      "id": 2,
+      "name": "2. Sınıf",
+      "description": "İlkokul 2. sınıf öğrencileri",
+      "ageRange": "7-8 yaş",
+      "studentCount": 5
+    },
+    {
+      "id": 3,
+      "name": "3. Sınıf",
+      "description": "İlkokul 3. sınıf öğrencileri",
+      "ageRange": "8-9 yaş",
+      "studentCount": 0
+    },
+    {
+      "id": 4,
+      "name": "4. Sınıf",
+      "description": "İlkokul 4. sınıf öğrencileri",
+      "ageRange": "9-10 yaş",
+      "studentCount": 0
+    },
+    {
+      "id": 5,
+      "name": "5. Sınıf",
+      "description": "Ortaokul 5. sınıf öğrencileri",
+      "ageRange": "10-11 yaş",
+      "studentCount": 0
+    }
+  ]
+} 

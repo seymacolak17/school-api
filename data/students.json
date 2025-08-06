@@ -1,0 +1,74 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Ahmet Yılmaz",
+      "level": 1,
+      "age": 6,
+      "email": "ahmet.yilmaz@bilfen.com"
+    },
+    {
+      "id": 2,
+      "name": "Ayşe Demir",
+      "level": 1,
+      "age": 6,
+      "email": "ayse.demir@bilfen.com"
+    },
+    {
+      "id": 3,
+      "name": "Mehmet Kaya",
+      "level": 1,
+      "age": 7,
+      "email": "mehmet.kaya@bilfen.com"
+    },
+    {
+      "id": 4,
+      "name": "Fatma Özkan",
+      "level": 1,
+      "age": 6,
+      "email": "fatma.ozkan@bilfen.com"
+    },
+    {
+      "id": 5,
+      "name": "Ali Çelik",
+      "level": 1,
+      "age": 7,
+      "email": "ali.celik@bilfen.com"
+    },
+    {
+      "id": 6,
+      "name": "Zeynep Arslan",
+      "level": 2,
+      "age": 7,
+      "email": "zeynep.arslan@bilfen.com"
+    },
+    {
+      "id": 7,
+      "name": "Can Öztürk",
+      "level": 2,
+      "age": 8,
+      "email": "can.ozturk@bilfen.com"
+    },
+    {
+      "id": 8,
+      "name": "Elif Yıldız",
+      "level": 2,
+      "age": 7,
+      "email": "elif.yildiz@bilfen.com"
+    },
+    {
+      "id": 9,
+      "name": "Burak Şahin",
+      "level": 2,
+      "age": 8,
+      "email": "burak.sahin@bilfen.com"
+    },
+    {
+      "id": 10,
+      "name": "Selin Koç",
+      "level": 2,
+      "age": 7,
+      "email": "selin.koc@bilfen.com"
+    }
+  ]
+} 

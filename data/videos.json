@@ -1,0 +1,54 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "title": "Toplama İşlemi",
+      "filename": "toplama_islemi.mp4",
+      "description": "Temel toplama işlemleri öğretimi",
+      "duration": "15:30",
+      "subject": "Matematik",
+      "addedAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "studentId": 1,
+      "title": "Çıkarma İşlemi",
+      "filename": "cikarma_islemi.mp4",
+      "description": "Temel çıkarma işlemleri öğretimi",
+      "duration": "12:45",
+      "subject": "Matematik",
+      "addedAt": "2025-01-16T14:20:00Z"
+    },
+    {
+      "id": 3,
+      "studentId": 2,
+      "title": "Alfabe Öğrenimi",
+      "filename": "alfabe_ogrenimi.mp4",
+      "description": "Türkçe alfabesi öğretimi",
+      "duration": "20:15",
+      "subject": "Türkçe",
+      "addedAt": "2024-05-14T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "studentId": 6,
+      "title": "Çarpma İşlemi",
+      "filename": "carpma_islemi.mp4",
+      "description": "Temel çarpma işlemleri öğretimi",
+      "duration": "18:30",
+      "subject": "Matematik",
+      "addedAt": "2023-09-17T11:45:00Z"
+    },
+    {
+      "id": 5,
+      "studentId": 7,
+      "title": "Okuma Yazma",
+      "filename": "okuma_yazma.mp4",
+      "description": "Temel okuma yazma becerileri",
+      "duration": "25:10",
+      "subject": "Türkçe",
+      "addedAt": "2024-08-18T16:30:00Z"
+    }
+  ]
+}
